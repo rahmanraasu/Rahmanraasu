@@ -1,1 +1,12 @@
 
+{
+  "name": "সাহিত্য অঙ্গন | আবদুর রহমান রাসু",
+  "short_name": "সাহিত্য অঙ্গন",
+  "description": "আবদুর রহমান রাসুর সাহিত্য পত্রিকা",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f4ec",
+  "theme_color": "#f7f4ec"
+}
